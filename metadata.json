@@ -1,0 +1,6 @@
+{
+  "name": "Bloodlines PSP",
+  "description": "Dedicated PPSSPP-based Android launcher and modern third-person touch-control interface for Assassin's Creed: Bloodlines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

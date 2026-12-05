@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Bloodlines PSP</string>
+    <string name="launcher_subtitle">ANIMUS TACTICAL EMULATION HUB</string>
+    <string name="launcher_title">Assassin\'s Creed: Bloodlines</string>
+    <string name="select_game_iso">SELECT GAME ISO</string>
+    <string name="launch_game">LAUNCH GAME</string>
+    <string name="resume_game">RESUME SESSION</string>
+    <string name="hud_editor">HUD LAYOUT EDITOR</string>
+    <string name="engine_settings">ENGINE &amp; CAMERA SETTINGS</string>
+    <string name="no_iso_selected">No PSP ISO/CSO Selected</string>
+    <string name="no_iso_hint">Select your legally obtained Assassin\'s Creed: Bloodlines (.iso or .cso) image from device storage to verify Disc ID and configure controls.</string>
+    <string name="native_engine_ready">PPSSPP Native Engine Ready</string>
+    <string name="native_engine_missing">PPSSPP Native Source Pending</string>
+    <string name="native_engine_missing_detail">libppsspp_jni.so is not yet compiled in this build. Clone hrydgard/ppsspp into third_party/ppsspp and rebuild with Android Studio NDK/CMake to enable live PSP emulation.</string>
+    <string name="cd_hero_banner">Atmospheric medieval port fortress launcher banner</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_settings">Open engine and camera settings</string>
+    <string name="cd_hud_editor">Open drag-and-drop HUD editor</string>
+    <string name="cd_camera_reset">Recenter camera behind character</string>
+    <string name="cd_pause_menu">Open emulation quick menu</string>
+</resources>
